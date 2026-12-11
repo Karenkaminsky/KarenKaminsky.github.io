@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça as ferramentas e tecnologias que Karen Kaminsky utiliza.">
+    <meta name="theme-color" content="#0b0614">
+    <title>Hard Skills | Karen Kaminsky</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/particles.css">
+    <link rel="stylesheet" href="css/hard-skills.css">
+
+    <script src="js/script.js" defer></script>
+    <script src="js/particles.js" defer></script>
+</head>
+
+<body>
+
+    <div id="particles-background" aria-hidden="true">
+        <canvas id="particles-canvas"></canvas>
+    </div>
+
+    <header class="navbar">
+        <a class="logo" href="index.html" aria-label="Karen Kaminsky - início">
+            <span class="logo-mark" aria-hidden="true">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#e9c5ff"/>
+                            <stop offset="50%" stop-color="#c084fc"/>
+                            <stop offset="100%" stop-color="#7c3aed"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M10 7 H20 V27 L41 7 H55 L32 30 L56 57 H42 L25 38 L20 43 V57 H10 Z" fill="url(#logoGradient)"/>
+                </svg>
+            </span>
+            <span class="logo-divider"></span>
+            <span class="logo-name">
+                <span>KAREN</span>
+                <span>KAMINSKY</span>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre mim</a></li>
+                <li><a href="experiencia.html">Experiência</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="hard-skills.html" class="active" aria-current="page">Hard Skills</a></li>
+                <li><a href="soft-skills.html">Soft Skills</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="skills-section">
+
+            <!-- TÍTULO CENTRALIZADO (IDÊNTICO AO DE PROJETOS) -->
+            <div class="skills-heading">
+                <span class="section-subtitle">MEU CONHECIMENTO TÉCNICO</span>
+                <h1>Minhas <span>Ferramentas.</span></h1>
+                <p>
+                    Tecnologias, IDEs e ferramentas que utilizo diariamente para construir soluções, 
+                    desenvolver projetos acadêmicos e pessoais, e garantir a infraestrutura dos meus códigos.
+                </p>
+            </div>
+
+            <!-- CATEGORIA 1 -->
+            <div class="skills-category">
+                <h2 class="skills-category-title"><i class="fas fa-code"></i> Desenvolvimento & IDE</h2>
+                <div class="skills-grid">
+                    
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-html5" style="color: #E34F26;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>VS Code</h2>
+                            </div>
+                            <p class="skill-description">
+                                Meu editor principal para front-end. Utilizo para HTML, CSS, JavaScript e iniciando os estudos em Python.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Avançado</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-java" style="color: #f89820;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>Eclipse IDE</h2>
+                            </div>
+                            <p class="skill-description">
+                                Ambiente utilizado para o desenvolvimento de projetos pessoais e atividades acadêmicas focadas em Java.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-python" style="color: #3776AB;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>Python</h2>
+                            </div>
+                            <p class="skill-description">
+                                Linguagem que estou iniciando os estudos, focada em lógica de programação e automação.
+                            </p>
+                            <div class="skill-technologies">
+                                <span style="background: rgba(52, 211, 153, 0.10); border-color: rgba(52, 211, 153, 0.20); color: #34D399;">Em aprendizado</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- CATEGORIA 2 -->
+            <div class="skills-category">
+                <h2 class="skills-category-title"><i class="fas fa-mobile-alt"></i> Mobile & Backend</h2>
+                <div class="skills-grid">
+                    
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-android" style="color: #3DDC84;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>Android Studio</h2>
+                            </div>
+                            <p class="skill-description">
+                                Utilizado para desenvolver o FreelaDuo (meu TCC), um app Android em Java que funciona online e offline.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fas fa-leaf" style="color: #6DB33F;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>Spring Boot</h2>
+                            </div>
+                            <p class="skill-description">
+                                Framework Java utilizado para criação de APIs RESTful e estruturação de back-end para meus projetos.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <!-- Imagem do Postman -->
+                            <img src="assets/img/postman1.png" alt="Ícone do Postman" style="width: 60px; height: 60px; object-fit: contain;">
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>Postman</h2>
+                            </div>
+                            <p class="skill-description">
+                                Ferramenta essencial para testar, documentar e validar as rotas e requisições das APIs que desenvolvo.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- CATEGORIA 3 -->
+            <div class="skills-category">
+                <h2 class="skills-category-title"><i class="fas fa-database"></i> Banco de Dados & Servidores</h2>
+                <div class="skills-grid">
+                    
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fas fa-server" style="color: #FB7A24;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>XAMPP / WampServer</h2>
+                            </div>
+                            <p class="skill-description">
+                                Ambientes locais de servidor utilizados para rodar o Apache e gerenciar bancos de dados durante o desenvolvimento.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fas fa-database" style="color: #4479A1;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>MySQL / MariaDB</h2>
+                            </div>
+                            <p class="skill-description">
+                                Sistemas de gerenciamento de banco de dados relacionais que utilizo para armazenar dados dos meus projetos.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- CATEGORIA 4 -->
+            <div class="skills-category">
+                <h2 class="skills-category-title"><i class="fas fa-tools"></i> Infraestrutura & Versionamento</h2>
+                <div class="skills-grid">
+                    
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-git-alt" style="color: #F05032;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>Git Bash</h2>
+                            </div>
+                            <p class="skill-description">
+                                Terminal utilizado para controle de versão, execução de comandos e integração local com repositórios remotos.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-github" style="color: #ffffff;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>GitHub</h2>
+                            </div>
+                            <p class="skill-description">
+                                Plataforma onde hospedo meus códigos, gerencio versões de projetos e compartilho meu portfólio e TCC.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Intermediário</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-linux" style="color: #FCC624;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>BigLinux</h2>
+                            </div>
+                            <p class="skill-description">
+                                Minha distribuição Linux principal. Utilizo no dia a dia para estudar, programar e gerenciar o ecossistema do meu PC.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Avançado</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-media">
+                            <i class="fab fa-windows" style="color: #0078D7;"></i>
+                        </div>
+                        <div class="skill-content">
+                            <div class="skill-header">
+                                <h2>Windows</h2>
+                            </div>
+                            <p class="skill-description">
+                                Sistema operacional utilizado para estudos, configuração de ambientes de desenvolvimento e uso de ferramentas corporativas.
+                            </p>
+                            <div class="skill-technologies">
+                                <span>Avançado</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a class="footer-logo" href="index.html">Karen Kaminsky</a>
+                <p>Desenvolvendo ideias e transformando aprendizado em projetos.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Navegação</h3>
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="experiencia.html">Experiência</a>
+                <a href="formacao.html">Formação</a>
+                <a href="projetos.html">Projetos</a>
+            </div>
+            <div class="footer-column">
+                <h3>Conecte-se</h3>
+                <a href="https://github.com/Karenkaminsky" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/karenkaminsky/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Karen Kaminsky. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

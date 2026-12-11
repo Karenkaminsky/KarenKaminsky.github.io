@@ -1,0 +1,235 @@
+/* =========================================================
+   1. SEÇÃO PRINCIPAL
+========================================================= */
+.skills-section {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 80px 30px;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   2. CABEÇALHO DA PÁGINA
+========================================================= */
+.skills-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.skills-heading .section-subtitle {
+    display: block;
+    color: #aeb5c7;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.skills-heading h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.skills-heading h1 span {
+    color: #c084fc;
+    background: linear-gradient(90deg, #e9c5ff, #c084fc, #7c3aed);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.skills-heading p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #aaa;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   3. CATEGORIAS
+========================================================= */
+.skills-category {
+    margin-bottom: 60px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.skills-category-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f8fafc;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(192, 132, 252, 0.15);
+}
+
+.skills-category-title i {
+    color: #c084fc;
+}
+
+/* =========================================================
+   4. GRADE DE CARDS
+========================================================= */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* =========================================================
+   5. CARD DA FERRAMENTA
+========================================================= */
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(192, 132, 252, 0.25);
+    border-radius: 25px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    padding: 28px; /* O padding agora é no card todo */
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(192, 132, 252, 0.55);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================================
+   6. CONTEÚDO DO CARD (Onde fica tudo)
+========================================================= */
+.skill-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* CABEÇALHO: ÍCONE + TÍTULO (Lado a lado) */
+.skill-header {
+    display: flex;
+    align-items: center; /* Centraliza o ícone com o texto verticalmente */
+    gap: 15px; /* Espaço entre o ícone e o nome */
+    margin-bottom: 15px;
+}
+
+/* Estilo para os ícones do FontAwesome */
+.skill-header i {
+    font-size: 2.2rem; /* Tamanho do ícone */
+    transition: transform 0.3s ease;
+}
+
+/* Estilo para a imagem (Postman) */
+.skill-header-img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* Efeito de zoom no ícone ao passar o mouse */
+.skill-card:hover .skill-header i,
+.skill-card:hover .skill-header-img {
+    transform: scale(1.1);
+}
+
+/* Título */
+.skill-header h2 {
+    font-size: 1.4rem;
+    margin: 0; /* Remove margem padrão do h2 */
+    color: #fff;
+}
+
+/* =========================================================
+   7. DESCRIÇÃO E TAGS
+========================================================= */
+.skill-description {
+    color: #aaa;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 22px;
+    flex-grow: 1; /* Empurra as tags para o final */
+}
+
+.skill-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.skill-technologies span {
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    background: rgba(192, 132, 252, 0.10);
+    border: 1px solid rgba(192, 132, 252, 0.20);
+
+    color: #d8b4fe;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* =========================================================
+   8. RESPONSIVIDADE
+========================================================= */
+@media (max-width: 768px) {
+    .skills-section {
+        padding: 60px 20px;
+    }
+
+    .skills-heading h1 {
+        font-size: 2.4rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .skill-card {
+        padding: 20px; /* Padding menor no tablet/celular */
+    }
+}
+
+@media (max-width: 560px) {
+    .skills-section {
+        padding: 45px 18px;
+    }
+
+    .skills-heading {
+        margin-bottom: 40px;
+    }
+
+    .skills-heading h1 {
+        font-size: 2rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .skill-header h2 {
+        font-size: 1.2rem;
+    }
+}
