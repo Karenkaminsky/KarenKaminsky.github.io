@@ -7,40 +7,21 @@ document.addEventListener("DOMContentLoaded", () => {
         ".formation-footer-message"
     );
 
-    // Verifica suporte ao Intersection Observer
-    if (!("IntersectionObserver" in window)) {
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15 });
+
         animatedElements.forEach(element => {
-            element.classList.add("visible");
+            element.classList.add("reveal");
+            observer.observe(element);
         });
-
-        return;
+    } else {
+        animatedElements.forEach(element => element.classList.add("visible"));
     }
-
-    const observer = new IntersectionObserver((entries, observer) => {
-
-        entries.forEach(entry => {
-
-            if (entry.isIntersecting) {
-
-                entry.target.classList.add("visible");
-
-                observer.unobserve(entry.target);
-
-            }
-
-        });
-
-    }, {
-        threshold: 0.15
-    });
-
-
-    animatedElements.forEach(element => {
-
-        element.classList.add("reveal");
-
-        observer.observe(element);
-
-    });
-
 });
