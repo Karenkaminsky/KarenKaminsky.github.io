@@ -6,101 +6,115 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Entre em contato com Karen Kaminsky. Vamos conversar sobre tecnologia, desenvolvimento, projetos e oportunidades profissionais.">
-
-    <meta name="theme-color" content="#070D17">
+    <meta name="description" content="Entre em contato com Karen Kaminsky para conversar sobre oportunidades profissionais, projetos, tecnologia e desenvolvimento.">
+    <meta name="theme-color" content="#171b2d">
 
     <title>Contato | Karen Kaminsky</title>
 
-    <!-- FONTES -->
+    <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- FONT AWESOME -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- CSS GLOBAL -->
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/particles.css">
-
-    <!-- CSS DA PÁGINA -->
     <link rel="stylesheet" href="css/contato.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+    <script src="js/particles.js" defer></script>
+    <script src="js/contato.js" defer></script>
 </head>
 
 <body>
 
-    <!-- =========================================
-         FUNDO ANIMADO DE PARTÍCULAS
-    ========================================== -->
+    <!-- FUNDO ANIMADO -->
+    <div id="particles-background" aria-hidden="true">
+        <canvas id="particles-canvas"></canvas>
+    </div>
 
-    <div id="particles-js"></div>
-
-
-    <!-- =========================================
-         NAVEGAÇÃO
-    ========================================== -->
-
+    <!-- CABEÇALHO -->
     <header class="navbar">
 
-        <a href="index.html" class="logo">
-            KK.
+        <a class="logo" href="index.html" aria-label="Karen Kaminsky - início">
+
+            <span class="logo-mark" aria-hidden="true">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#e9c5ff"/>
+                            <stop offset="50%" stop-color="#c084fc"/>
+                            <stop offset="100%" stop-color="#7c3aed"/>
+                        </linearGradient>
+                    </defs>
+
+                    <path
+                        d="M10 7 H20 V27 L41 7 H55 L32 30 L56 57 H42 L25 38 L20 43 V57 H10 Z"
+                        fill="url(#logoGradient)"/>
+                </svg>
+            </span>
+
+            <span class="logo-divider"></span>
+
+            <span class="logo-name">
+                <span>KAREN</span>
+                <span>KAMINSKY</span>
+            </span>
+
         </a>
 
+        <!-- MENU MOBILE -->
         <button
             class="menu-toggle"
             id="menu-toggle"
-            aria-label="Abrir menu de navegação"
-            aria-expanded="false">
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
 
             <i class="fas fa-bars"></i>
 
         </button>
 
-        <nav class="main-nav" id="main-nav">
+        <!-- NAVEGAÇÃO -->
+        <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
 
-            <a href="index.html">Início</a>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre mim</a></li>
+                <li><a href="experiencia.html">Experiência</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="hard-skills.html">Hard Skills</a></li>
+                <li><a href="soft-skills.html">Soft Skills</a></li>
 
-            <a href="sobre-mim.html">Sobre mim</a>
-
-            <a href="experiencia.html">Experiência</a>
-
-            <a href="formacao.html">Formação</a>
-
-            <a href="projetos.html">Projetos</a>
-
-            <a href="hard-skills.html">Hard Skills</a>
-
-            <a href="soft-skills.html">Soft Skills</a>
-
-            <a href="contato.html" class="active">Contato</a>
+                <li>
+                    <a href="contato.html" class="active" aria-current="page">
+                        Contato
+                    </a>
+                </li>
+            </ul>
 
         </nav>
 
     </header>
 
-
-    <!-- =========================================
-         CONTEÚDO PRINCIPAL
-    ========================================== -->
-
+    <!-- CONTEÚDO PRINCIPAL -->
     <main class="container-scroll">
 
         <section class="contact-page">
 
-
-            <!-- CABEÇALHO DA PÁGINA -->
-
+            <!-- APRESENTAÇÃO -->
             <div class="contact-page-heading contact-reveal">
 
                 <span class="contact-page-eyebrow">
-
                     <span class="eyebrow-line"></span>
-
                     VAMOS CONVERSAR?
-
                 </span>
 
                 <h1>
@@ -113,16 +127,10 @@
 
             </div>
 
-
-            <!-- =================================
-                 PAINEL PRINCIPAL
-            ================================== -->
-
+            <!-- PAINEL PRINCIPAL -->
             <section class="contact-hero">
 
-
                 <!-- FORMULÁRIO À ESQUERDA -->
-
                 <div class="contact-form-wrapper contact-reveal">
 
                     <div class="contact-form-glow"></div>
@@ -131,13 +139,10 @@
 
                         <div class="form-glass-reflection"></div>
 
-
-                        <!-- TÍTULO DO FORMULÁRIO -->
-
+                        <!-- TÍTULO -->
                         <div class="form-header">
 
                             <div>
-
                                 <span class="form-eyebrow">
                                     GET IN TOUCH
                                 </span>
@@ -146,30 +151,22 @@
                                     Envie uma
                                     <span>mensagem.</span>
                                 </h2>
-
                             </div>
 
                             <div class="form-header-icon">
-
                                 <i class="far fa-paper-plane"></i>
-
                             </div>
 
                         </div>
-
 
                         <p class="form-description">
                             Preencha os campos abaixo e vamos iniciar uma conversa.
                         </p>
 
-
                         <!-- FORMULÁRIO -->
-
                         <form id="contact-form" novalidate>
 
-
                             <!-- NOME -->
-
                             <div class="form-group">
 
                                 <label for="contact-name">
@@ -177,7 +174,6 @@
                                 </label>
 
                                 <div class="input-wrapper">
-
                                     <i class="far fa-user"></i>
 
                                     <input
@@ -188,16 +184,13 @@
                                         autocomplete="name"
                                         minlength="2"
                                         required>
-
                                 </div>
 
                                 <span class="field-error" id="name-error"></span>
 
                             </div>
 
-
                             <!-- E-MAIL -->
-
                             <div class="form-group">
 
                                 <label for="contact-email">
@@ -205,7 +198,6 @@
                                 </label>
 
                                 <div class="input-wrapper">
-
                                     <i class="far fa-envelope"></i>
 
                                     <input
@@ -215,16 +207,13 @@
                                         placeholder="seuemail@exemplo.com"
                                         autocomplete="email"
                                         required>
-
                                 </div>
 
                                 <span class="field-error" id="email-error"></span>
 
                             </div>
 
-
                             <!-- ASSUNTO -->
-
                             <div class="form-group">
 
                                 <label for="contact-subject">
@@ -274,9 +263,7 @@
 
                             </div>
 
-
                             <!-- MENSAGEM -->
-
                             <div class="form-group">
 
                                 <label for="contact-message">
@@ -310,9 +297,7 @@
 
                             </div>
 
-
                             <!-- FEEDBACK -->
-
                             <div
                                 class="form-feedback"
                                 id="form-feedback"
@@ -320,9 +305,7 @@
                                 aria-live="polite">
                             </div>
 
-
-                            <!-- BOTÃO DE ENVIO -->
-
+                            <!-- BOTÃO -->
                             <button
                                 type="submit"
                                 class="contact-submit"
@@ -334,9 +317,7 @@
 
                             </button>
 
-
                             <!-- PRIVACIDADE -->
-
                             <div class="form-security">
 
                                 <i class="fas fa-lock"></i>
@@ -353,60 +334,36 @@
 
                 </div>
 
-
-                <!-- =================================
-                     ELEMENTO VISUAL 3D À DIREITA
-                ================================== -->
-
+                <!-- ELEMENTO VISUAL 3D À DIREITA -->
                 <div class="contact-visual contact-reveal">
-
-
-                    <!-- LUZ AMBIENTE -->
 
                     <div class="visual-glow"></div>
 
-
                     <!-- ÓRBITAS -->
-
                     <div class="visual-orbit orbit-one"></div>
-
                     <div class="visual-orbit orbit-two"></div>
-
                     <div class="visual-orbit orbit-three"></div>
 
-
                     <!-- ESTRELA -->
-
                     <div class="visual-star">
 
                         <div class="star-layer star-back"></div>
-
                         <div class="star-layer star-middle"></div>
-
                         <div class="star-layer star-front"></div>
 
                     </div>
 
-
                     <!-- PARTÍCULAS DECORATIVAS -->
-
                     <div class="visual-particle particle-one"></div>
-
                     <div class="visual-particle particle-two"></div>
-
                     <div class="visual-particle particle-three"></div>
-
                     <div class="visual-particle particle-four"></div>
 
                 </div>
 
             </section>
 
-
-            <!-- =================================
-                 FRASE DE ENCERRAMENTO
-            ================================== -->
-
+            <!-- ENCERRAMENTO -->
             <section class="contact-bottom contact-reveal">
 
                 <div class="bottom-line"></div>
@@ -421,13 +378,9 @@
                 </h2>
 
                 <div class="bottom-decoration">
-
                     <span></span>
-
                     <i class="fas fa-asterisk"></i>
-
                     <span></span>
-
                 </div>
 
             </section>
@@ -436,18 +389,12 @@
 
     </main>
 
-
-    <!-- =========================================
-         RODAPÉ
-    ========================================== -->
-
+    <!-- RODAPÉ -->
     <footer class="footer">
 
         <div class="footer-content">
 
-
             <!-- IDENTIDADE -->
-
             <div class="footer-brand">
 
                 <a class="footer-logo" href="index.html">
@@ -469,7 +416,6 @@
                         aria-label="GitHub">
 
                         <i class="fab fa-github"></i>
-
                     </a>
 
                     <a
@@ -479,7 +425,6 @@
                         aria-label="LinkedIn">
 
                         <i class="fab fa-linkedin"></i>
-
                     </a>
 
                     <a
@@ -488,16 +433,13 @@
                         aria-label="Baixar currículo">
 
                         <i class="fas fa-file-pdf"></i>
-
                     </a>
 
                 </div>
 
             </div>
 
-
             <!-- INFORMAÇÕES -->
-
             <div class="footer-column footer-info">
 
                 <h3>Conecte-se</h3>
@@ -518,20 +460,15 @@
                 </p>
 
                 <a class="footer-contact-link" href="contato.html">
-
                     Vamos conversar?
-
                     <i class="fas fa-arrow-right"></i>
-
                 </a>
 
             </div>
 
         </div>
 
-
         <!-- DIREITOS AUTORAIS -->
-
         <div class="footer-bottom">
 
             <p>
@@ -542,20 +479,5 @@
 
     </footer>
 
-
-    <!-- =========================================
-         JAVASCRIPT
-    ========================================== -->
-
-    <!-- FUNDO DE PARTÍCULAS -->
-    <script src="js/particles.js"></script>
-
-    <!-- FUNCIONALIDADES GLOBAIS E MENU -->
-    <script src="js/script.js"></script>
-
-    <!-- VALIDAÇÃO DO FORMULÁRIO -->
-    <script src="js/contato.js"></script>
-
 </body>
-
 </html>
