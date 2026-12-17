@@ -1,0 +1,630 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça as habilidades comportamentais de Karen Kaminsky e como elas fazem parte de sua trajetória profissional.">
+    <meta name="theme-color" content="#171b2d">
+
+    <title>Soft Skills | Karen Kaminsky</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ÍCONES -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/particles.css">
+    <link rel="stylesheet" href="css/soft-skills.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js" defer></script>
+    <script src="js/particles.js" defer></script>
+    <script src="js/soft-skills.js" defer></script>
+</head>
+
+<body>
+
+    <!-- FUNDO ANIMADO -->
+    <div id="particles-background" aria-hidden="true">
+        <canvas id="particles-canvas"></canvas>
+    </div>
+
+    <!-- CABEÇALHO -->
+    <header class="navbar">
+
+        <a class="logo" href="index.html" aria-label="Karen Kaminsky - início">
+
+            <span class="logo-mark" aria-hidden="true">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#e9c5ff"/>
+                            <stop offset="50%" stop-color="#c084fc"/>
+                            <stop offset="100%" stop-color="#7c3aed"/>
+                        </linearGradient>
+                    </defs>
+
+                    <path
+                        d="M10 7 H20 V27 L41 7 H55 L32 30 L56 57 H42 L25 38 L20 43 V57 H10 Z"
+                        fill="url(#logoGradient)"/>
+                </svg>
+            </span>
+
+            <span class="logo-divider" aria-hidden="true"></span>
+
+            <span class="logo-name">
+                <span>KAREN</span>
+                <span>KAMINSKY</span>
+            </span>
+
+        </a>
+
+        <!-- MENU MOBILE -->
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="main-nav">
+
+            <i class="fas fa-bars"></i>
+
+        </button>
+
+        <!-- NAVEGAÇÃO -->
+        <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre mim</a></li>
+                <li><a href="experiencia.html">Experiência</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="hard-skills.html">Hard Skills</a></li>
+                <li>
+                    <a href="soft-skills.html" class="active" aria-current="page">
+                        Soft Skills
+                    </a>
+                </li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main class="container-scroll soft-page">
+
+        <!-- APRESENTAÇÃO SOFT SKILLS -->
+        <section class="soft-hero">
+
+            <!-- TEXTO DE APRESENTAÇÃO -->
+            <div class="soft-hero-content">
+
+                <span class="soft-eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    BEYOND THE CODE
+                </span>
+
+                <h1>
+                    Muito além
+                    <span>de desenvolver.</span>
+                </h1>
+
+                <p class="soft-hero-description">
+                    A tecnologia é construída por pessoas, ideias e experiências.
+                    Conheça as habilidades que fazem parte da minha maneira
+                    de aprender, colaborar e transformar desafios em soluções.
+                </p>
+
+                <a href="#habilidades" class="soft-scroll-link">
+                    Explorar habilidades
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+
+                <div class="hero-mini-info">
+                    <span></span>
+                    <p>10 competências · Uma trajetória em evolução</p>
+                </div>
+
+            </div>
+
+            <!-- COMPOSIÇÃO VISUAL 3D -->
+            <div class="soft-visual" id="soft-visual">
+
+                <div class="visual-glow"></div>
+
+                <!-- OBJETOS CROMADOS -->
+                <div class="chrome-object chrome-object-one"></div>
+                <div class="chrome-object chrome-object-two"></div>
+                <div class="chrome-object chrome-object-three"></div>
+
+                <!-- PAINEL SECUNDÁRIO -->
+                <div class="glass-panel-secondary">
+
+                    <div class="secondary-brand">KK</div>
+
+                    <div class="secondary-content">
+                        <span>MY PROFESSIONAL JOURNEY</span>
+                        <strong>Ideas become possibilities.</strong>
+                    </div>
+
+                    <div class="secondary-symbol">
+                        <i class="fas fa-asterisk"></i>
+                    </div>
+
+                </div>
+
+                <!-- PAINEL PRINCIPAL -->
+                <div class="glass-scene" id="glass-scene">
+
+                    <div class="glass-panel">
+
+                        <div class="glass-reflection"></div>
+                        <div class="glass-shine"></div>
+
+                        <div class="panel-header">
+
+                            <div class="panel-brand">KK</div>
+
+                            <div class="panel-caption">
+                                <span>PERSONAL PROFILE</span>
+                                <span>HUMAN SKILLS · 2026</span>
+                            </div>
+
+                        </div>
+
+                        <div class="panel-main-content">
+
+                            <span class="panel-kicker">
+                                BEYOND THE CODE
+                            </span>
+
+                            <h2>
+                                Soft
+                                <span>Skills.</span>
+                            </h2>
+
+                            <p>
+                                The human side of technology.
+                            </p>
+
+                        </div>
+
+                        <div class="panel-footer">
+
+                            <div>
+                                <span>01 — 10</span>
+                                <strong>COMPETÊNCIAS</strong>
+                            </div>
+
+                            <div class="panel-footer-symbol">
+                                <i class="fas fa-arrow-up-right-from-square"></i>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD FLUTUANTE -->
+                <div class="floating-glass-card">
+
+                    <span class="floating-card-icon">
+                        <i class="fas fa-brain"></i>
+                    </span>
+
+                    <div>
+                        <strong>Human skills</strong>
+                        <span>Constant evolution</span>
+                    </div>
+
+                    <span class="floating-status"></span>
+
+                </div>
+
+                <div class="visual-light-point"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HABILIDADES -->
+        <section class="soft-skills-section" id="habilidades">
+
+            <div class="soft-section-heading">
+
+                <div>
+                    <span class="soft-eyebrow">MINHAS COMPETÊNCIAS</span>
+
+                    <h2>
+                        Habilidades que
+                        <span>constroem minha trajetória.</span>
+                    </h2>
+                </div>
+
+                <p>
+                    Competências que procuro desenvolver e aplicar
+                    diariamente em meus estudos, projetos e experiências.
+                </p>
+
+            </div>
+
+            <div class="soft-skills-grid">
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">01</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Comunicação</h3>
+                    <p>
+                        Compartilhar informações com clareza,
+                        ouvir diferentes perspectivas e facilitar
+                        a troca de conhecimentos.
+                    </p>
+                    <span class="skill-category">Relacionamento</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">02</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-list-check"></i>
+                    </div>
+                    <h3>Organização</h3>
+                    <p>
+                        Estruturar atividades, manter informações
+                        organizadas e estabelecer prioridades
+                        para alcançar objetivos.
+                    </p>
+                    <span class="skill-category">Planejamento</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">03</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-people-group"></i>
+                    </div>
+                    <h3>Trabalho em equipe</h3>
+                    <p>
+                        Colaborar com outras pessoas, respeitar
+                        diferentes ideias e contribuir para
+                        resultados em conjunto.
+                    </p>
+                    <span class="skill-category">Colaboração</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">04</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Resolução de problemas</h3>
+                    <p>
+                        Investigar situações, identificar possíveis
+                        causas e buscar soluções eficientes
+                        para diferentes desafios.
+                    </p>
+                    <span class="skill-category">Pensamento estratégico</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">05</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Aprendizado contínuo</h3>
+                    <p>
+                        Buscar novos conhecimentos, explorar
+                        tecnologias e transformar experiências
+                        em oportunidades de evolução.
+                    </p>
+                    <span class="skill-category">Desenvolvimento</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">06</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-arrows-rotate"></i>
+                    </div>
+                    <h3>Adaptabilidade</h3>
+                    <p>
+                        Adaptar-se a mudanças, aprender novas
+                        ferramentas e lidar com diferentes
+                        situações e necessidades.
+                    </p>
+                    <span class="skill-category">Flexibilidade</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">07</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Proatividade</h3>
+                    <p>
+                        Identificar oportunidades de melhoria,
+                        tomar iniciativa e buscar alternativas
+                        antes que os problemas aumentem.
+                    </p>
+                    <span class="skill-category">Iniciativa</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">08</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>Responsabilidade</h3>
+                    <p>
+                        Assumir compromissos, cumprir atividades
+                        e agir com atenção e dedicação
+                        em cada tarefa.
+                    </p>
+                    <span class="skill-category">Comprometimento</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">09</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Criatividade</h3>
+                    <p>
+                        Explorar novas ideias, experimentar
+                        possibilidades e encontrar maneiras
+                        diferentes de desenvolver soluções.
+                    </p>
+                    <span class="skill-category">Inovação</span>
+                </article>
+
+                <article class="soft-skill-card">
+                    <span class="skill-number">10</span>
+                    <div class="skill-icon">
+                        <i class="fas fa-magnifying-glass-chart"></i>
+                    </div>
+                    <h3>Pensamento analítico</h3>
+                    <p>
+                        Observar detalhes, interpretar informações
+                        e avaliar diferentes possibilidades
+                        antes de tomar decisões.
+                    </p>
+                    <span class="skill-category">Análise</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HABILIDADES NA PRÁTICA -->
+        <section class="soft-practice-section" id="na-pratica">
+
+            <div class="soft-section-heading">
+
+                <div>
+                    <span class="soft-eyebrow">EXPERIÊNCIA EM AÇÃO</span>
+
+                    <h2>
+                        Minhas habilidades
+                        <span>na prática.</span>
+                    </h2>
+                </div>
+
+                <p>
+                    Cada experiência representa uma oportunidade
+                    de colocar conhecimentos e competências em ação.
+                </p>
+
+            </div>
+
+            <div class="practice-grid">
+
+                <!-- ANIDROL -->
+                <article class="practice-card">
+
+                    <div class="practice-top">
+                        <span class="practice-icon">
+                            <i class="fas fa-headset"></i>
+                        </span>
+
+                        <span class="practice-label">
+                            EXPERIÊNCIA PROFISSIONAL
+                        </span>
+                    </div>
+
+                    <h3>Suporte de TI</h3>
+
+                    <p class="practice-subtitle">Anidrol</p>
+
+                    <p class="practice-description">
+                        A rotina de suporte envolve compreender
+                        necessidades, investigar dificuldades e
+                        auxiliar na utilização de recursos tecnológicos.
+                    </p>
+
+                    <div class="practice-tags">
+                        <span>Comunicação</span>
+                        <span>Responsabilidade</span>
+                        <span>Resolução de problemas</span>
+                    </div>
+
+                </article>
+
+                <!-- AUTOMAÇÃO -->
+                <article class="practice-card">
+
+                    <div class="practice-top">
+                        <span class="practice-icon">
+                            <i class="fas fa-file-excel"></i>
+                        </span>
+
+                        <span class="practice-label">AUTOMAÇÃO</span>
+                    </div>
+
+                    <h3>Excel e VBA</h3>
+
+                    <p class="practice-subtitle">
+                        Soluções para processos empresariais
+                    </p>
+
+                    <p class="practice-description">
+                        A criação de macros e automações exige
+                        análise de processos, organização de dados
+                        e busca por soluções que facilitem atividades.
+                    </p>
+
+                    <div class="practice-tags">
+                        <span>Pensamento analítico</span>
+                        <span>Organização</span>
+                        <span>Criatividade</span>
+                    </div>
+
+                </article>
+
+                <!-- FREELADUO -->
+                <article class="practice-card">
+
+                    <div class="practice-top">
+                        <span class="practice-icon">
+                            <i class="fas fa-mobile-screen-button"></i>
+                        </span>
+
+                        <span class="practice-label">
+                            PROJETO DE DESENVOLVIMENTO
+                        </span>
+                    </div>
+
+                    <h3>FreelaDuo</h3>
+
+                    <p class="practice-subtitle">
+                        Desenvolvimento de aplicativo Android
+                    </p>
+
+                    <p class="practice-description">
+                        O desenvolvimento do aplicativo envolve
+                        pesquisa, testes, identificação de falhas
+                        e aprimoramento constante das funcionalidades.
+                    </p>
+
+                    <div class="practice-tags">
+                        <span>Aprendizado contínuo</span>
+                        <span>Adaptabilidade</span>
+                        <span>Resolução de problemas</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENSAGEM FINAL -->
+        <section class="soft-closing">
+
+            <div class="closing-decoration">
+                <i class="fas fa-sparkles"></i>
+            </div>
+
+            <span class="soft-eyebrow">EM CONSTANTE EVOLUÇÃO</span>
+
+            <h2>
+                Sempre aprendendo.
+                <span>Sempre evoluindo.</span>
+            </h2>
+
+            <p>
+                Acredito que cada desafio traz uma oportunidade
+                de crescimento. Continuo desenvolvendo minhas
+                habilidades para construir uma trajetória
+                profissional cada vez mais completa.
+            </p>
+
+            <a href="contato.html" class="soft-contact-link">
+                Vamos conversar?
+                <i class="fas fa-arrow-right"></i>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a class="footer-logo" href="index.html">
+                    Karen Kaminsky
+                </a>
+
+                <p class="footer-description">
+                    Estagiária de Suporte de TI e desenvolvedora web
+                    em formação. Sempre aprendendo, explorando tecnologias
+                    e construindo novas soluções.
+                </p>
+
+                <div class="footer-social">
+
+                    <a href="https://github.com/Karenkaminsky"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/karenkaminsky"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a href="curriculo.pdf"
+                       download="Curriculo_Karen_Kaminsky.pdf"
+                       aria-label="Baixar currículo">
+                        <i class="fas fa-file-pdf"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column footer-info">
+
+                <h3>Conecte-se</h3>
+
+                <p><i class="fas fa-code"></i> Tecnologia e desenvolvimento</p>
+                <p><i class="fas fa-graduation-cap"></i> Em constante aprendizado</p>
+                <p><i class="fas fa-lightbulb"></i> Interesse em desenvolvimento Full Stack</p>
+
+                <a class="footer-contact-link" href="contato.html">
+                    Vamos conversar?
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Karen Kaminsky. Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

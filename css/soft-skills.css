@@ -1,0 +1,1306 @@
+
+/* =====================================================
+   SOFT SKILLS - KAREN KAMINSKY
+   IDENTIDADE: PRATA, AZUL E ROXO
+===================================================== */
+
+.soft-page {
+    --soft-purple: #9270f5;
+    --soft-purple-light: #c4a8ff;
+    --soft-blue: #8ca9ff;
+    --soft-silver: #dce5f5;
+    --soft-text: #f4f0fa;
+    --soft-muted: #a5aabd;
+    --soft-card: rgba(23, 27, 45, 0.76);
+    --soft-border: rgba(192, 205, 255, 0.16);
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   HERO - APRESENTAÇÃO
+===================================================== */
+
+.soft-hero {
+    position: relative;
+    width: 100%;
+    max-width: 1350px;
+    min-height: 660px;
+    margin: 0 auto;
+    padding: 90px 45px;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 25px;
+
+    overflow: hidden;
+}
+
+.soft-hero-content {
+    position: relative;
+    z-index: 5;
+    max-width: 700px;
+
+    animation: softEnter 0.8s ease both;
+}
+
+.soft-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--soft-purple-light);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.eyebrow-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+
+    background: var(--soft-purple-light);
+    box-shadow: 0 0 14px var(--soft-blue);
+}
+
+.soft-hero h1 {
+    margin: 25px 0;
+
+    color: var(--soft-text);
+    font-size: clamp(3rem, 5vw, 4.8rem);
+    line-height: 1.08;
+    letter-spacing: -3px;
+}
+
+.soft-hero h1 span,
+.soft-section-heading h2 span,
+.soft-closing h2 span {
+    display: block;
+
+    background: linear-gradient(
+        110deg,
+        #ffffff 0%,
+        #cbd8ff 35%,
+        #8ca9ff 65%,
+        #a78bfa 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.soft-hero-description {
+    max-width: 590px;
+    margin-bottom: 30px;
+
+    color: var(--soft-muted);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.soft-scroll-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--soft-purple-light);
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+
+    transition: gap 0.3s ease, color 0.3s ease;
+}
+
+.soft-scroll-link:hover {
+    gap: 18px;
+    color: #ffffff;
+}
+
+.hero-mini-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.hero-mini-info > span {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background: var(--soft-blue);
+    box-shadow: 0 0 12px var(--soft-blue);
+}
+
+.hero-mini-info p {
+    color: #929cb5;
+    font-size: 0.76rem;
+}
+
+
+/* =====================================================
+   CENA VISUAL 3D
+===================================================== */
+
+.soft-visual {
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+    max-width: 650px;
+    min-height: 500px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    perspective: 1200px;
+    isolation: isolate;
+}
+
+.visual-glow {
+    position: absolute;
+    width: 75%;
+    height: 65%;
+    border-radius: 50%;
+
+    background: radial-gradient(
+        ellipse,
+        rgba(104, 126, 255, 0.23),
+        rgba(139, 92, 246, 0.13) 40%,
+        transparent 72%
+    );
+
+    filter: blur(35px);
+    z-index: -3;
+}
+
+
+/* =====================================================
+   OBJETOS CROMADOS
+===================================================== */
+
+.chrome-object {
+    position: absolute;
+    pointer-events: none;
+
+    border: 3px solid transparent;
+    border-radius: 45%;
+
+    background:
+        linear-gradient(#141827, #141827) padding-box,
+        linear-gradient(
+            135deg,
+            #f4f7ff,
+            #7887a9,
+            #e7eaff,
+            #7657d9,
+            #9bc6ff,
+            #343b55
+        ) border-box;
+
+    box-shadow:
+        inset 0 0 18px rgba(255,255,255,0.16),
+        0 0 18px rgba(126,146,255,0.13),
+        0 20px 45px rgba(0,0,0,0.35);
+}
+
+.chrome-object-one {
+    width: 240px;
+    height: 360px;
+
+    top: 2%;
+    right: 13%;
+
+    transform: rotate(34deg) skewY(-8deg);
+
+    animation: chromeFloat 8s ease-in-out infinite;
+    z-index: -2;
+}
+
+.chrome-object-two {
+    width: 370px;
+    height: 180px;
+
+    bottom: 5%;
+    left: 5%;
+
+    transform: rotate(-24deg) skewX(10deg);
+
+    animation: chromeFloat 10s ease-in-out infinite reverse;
+    z-index: -2;
+}
+
+.chrome-object-three {
+    width: 170px;
+    height: 260px;
+
+    top: 18%;
+    left: 2%;
+
+    border-width: 2px;
+    transform: rotate(-38deg);
+    opacity: 0.55;
+
+    z-index: -3;
+}
+
+@keyframes chromeFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -13px;
+    }
+}
+
+
+/* =====================================================
+   PAINEL SECUNDÁRIO
+===================================================== */
+
+.glass-panel-secondary {
+    position: absolute;
+
+    width: 68%;
+    height: 300px;
+
+    top: 7%;
+    right: -1%;
+
+    padding: 23px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    border: 1px solid rgba(216,225,255,0.35);
+    border-radius: 20px;
+
+    background: linear-gradient(
+        140deg,
+        rgba(178,196,255,0.2),
+        rgba(99,87,166,0.08) 45%,
+        rgba(92,153,255,0.15)
+    );
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    box-shadow:
+        inset 0 1px 1px rgba(255,255,255,0.3),
+        0 20px 50px rgba(0,0,0,0.3);
+
+    transform: rotate(8deg);
+    z-index: -1;
+}
+
+.secondary-brand {
+    width: 36px;
+    height: 36px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #ffffff, #b8c7e9);
+    color: #20243a;
+
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.secondary-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.secondary-content span {
+    color: #c8d4f5;
+    font-size: 0.58rem;
+    letter-spacing: 1.5px;
+}
+
+.secondary-content strong {
+    max-width: 190px;
+    color: #ffffff;
+    font-size: 1.55rem;
+    line-height: 1.15;
+}
+
+.secondary-symbol {
+    align-self: flex-end;
+    color: #d8dfff;
+    font-size: 1.5rem;
+}
+
+
+/* =====================================================
+   PAINEL PRINCIPAL - GLASSMORPHISM
+===================================================== */
+
+.glass-scene {
+    position: relative;
+
+    width: 88%;
+    max-width: 470px;
+    aspect-ratio: 0.91;
+
+    z-index: 2;
+
+    transform-style: preserve-3d;
+    transform: rotateY(-8deg) rotateX(3deg);
+
+    transition: transform 0.18s ease-out;
+    will-change: transform;
+}
+
+.glass-panel {
+    position: absolute;
+    inset: 0;
+
+    padding: 27px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(220,230,255,0.55);
+    border-radius: 23px;
+
+    background: linear-gradient(
+        130deg,
+        rgba(199,214,255,0.32),
+        rgba(115,102,180,0.13) 42%,
+        rgba(73,129,208,0.2) 75%,
+        rgba(185,168,255,0.16)
+    );
+
+    backdrop-filter: blur(20px) saturate(145%);
+    -webkit-backdrop-filter: blur(20px) saturate(145%);
+
+    box-shadow:
+        inset 1px 1px 1px rgba(255,255,255,0.45),
+        inset -1px -1px 1px rgba(145,170,255,0.16),
+        0 35px 80px rgba(0,0,0,0.5),
+        0 0 45px rgba(100,120,255,0.12);
+}
+
+
+/* Reflexos internos */
+
+.glass-reflection {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 10%,
+            rgba(255,255,255,0.36),
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 95% 85%,
+            rgba(102,155,255,0.23),
+            transparent 45%
+        );
+
+    pointer-events: none;
+}
+
+.glass-shine {
+    position: absolute;
+
+    top: -100%;
+    left: -45%;
+
+    width: 45%;
+    height: 300%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.16),
+        transparent
+    );
+
+    transform: rotate(28deg);
+    animation: glassShine 8s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes glassShine {
+    0%, 30% {
+        left: -60%;
+    }
+
+    65%, 100% {
+        left: 130%;
+    }
+}
+
+
+/* =====================================================
+   CABEÇALHO DO PAINEL
+===================================================== */
+
+.panel-header,
+.panel-main-content,
+.panel-footer {
+    position: relative;
+    z-index: 2;
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.panel-brand {
+    width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    color: #1c2338;
+    background: linear-gradient(145deg, #ffffff, #b6c7ed);
+
+    font-size: 0.78rem;
+    font-weight: 700;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.panel-caption {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.panel-caption span {
+    color: #e3eaff;
+    font-size: 0.58rem;
+    letter-spacing: 1.2px;
+}
+
+.panel-caption span:last-child {
+    color: #b7c7ec;
+    font-size: 0.52rem;
+}
+
+
+/* =====================================================
+   CONTEÚDO CENTRAL DO PAINEL
+===================================================== */
+
+.panel-kicker {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 7px 12px;
+
+    border: 1px solid rgba(218,225,255,0.25);
+    border-radius: 30px;
+
+    color: #f1f3ff;
+    background: rgba(116,128,203,0.22);
+
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.panel-main-content h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: clamp(3.5rem,6vw,5.2rem);
+    font-weight: 700;
+    line-height: 0.91;
+    letter-spacing: -4px;
+
+    text-shadow: 0 5px 20px rgba(32,37,70,0.25);
+}
+
+.panel-main-content h2 span {
+    display: block;
+
+    background: linear-gradient(
+        100deg,
+        #ffffff,
+        #d8e2ff 45%,
+        #a8baff 75%,
+        #cbb8ff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.panel-main-content p {
+    margin-top: 20px;
+
+    color: #e1e6fa;
+    font-size: 0.78rem;
+    letter-spacing: 0.3px;
+}
+
+
+/* =====================================================
+   RODAPÉ DO PAINEL
+===================================================== */
+
+.panel-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    padding-top: 20px;
+    border-top: 1px solid rgba(226,232,255,0.27);
+}
+
+.panel-footer > div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.panel-footer span {
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.panel-footer strong {
+    color: #c4d1f3;
+    font-size: 0.57rem;
+    letter-spacing: 1.4px;
+}
+
+.panel-footer-symbol {
+    color: #e3eaff;
+    font-size: 1.2rem;
+}
+
+
+/* =====================================================
+   CARD FLUTUANTE
+===================================================== */
+
+.floating-glass-card {
+    position: absolute;
+
+    right: -1%;
+    bottom: 8%;
+
+    min-width: 205px;
+    padding: 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    border: 1px solid rgba(211,224,255,0.35);
+    border-radius: 14px;
+
+    background: linear-gradient(
+        120deg,
+        rgba(151,172,228,0.3),
+        rgba(100,89,159,0.2)
+    );
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+
+    animation: floatingCard 5s ease-in-out infinite;
+    z-index: 4;
+}
+
+.floating-card-icon {
+    width: 37px;
+    height: 37px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 11px;
+
+    color: #e3eaff;
+    background: rgba(142,160,255,0.24);
+}
+
+.floating-glass-card > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.floating-glass-card strong {
+    color: #ffffff;
+    font-size: 0.72rem;
+}
+
+.floating-glass-card > div span {
+    color: #d1dbf7;
+    font-size: 0.6rem;
+}
+
+.floating-status {
+    width: 7px;
+    height: 7px;
+    margin-left: auto;
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background: #8faeff;
+    box-shadow: 0 0 10px #8faeff;
+}
+
+@keyframes floatingCard {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -10px;
+    }
+}
+
+
+/* =====================================================
+   DETALHE DE LUZ
+===================================================== */
+
+.visual-light-point {
+    position: absolute;
+
+    width: 9px;
+    height: 9px;
+
+    top: 15%;
+    left: 18%;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 12px #ffffff,
+        0 0 25px #8ca9ff,
+        0 0 45px #8b5cf6;
+
+    animation: lightPulse 3s ease-in-out infinite;
+}
+
+@keyframes lightPulse {
+    0%, 100% {
+        opacity: 0.5;
+        scale: 0.8;
+    }
+
+    50% {
+        opacity: 1;
+        scale: 1.3;
+    }
+}
+
+
+/* =====================================================
+   TÍTULOS DAS SEÇÕES
+===================================================== */
+
+.soft-skills-section,
+.soft-practice-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 75px 45px;
+}
+
+.soft-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+
+    margin-bottom: 45px;
+}
+
+.soft-section-heading h2 {
+    margin-top: 15px;
+
+    color: var(--soft-text);
+    font-size: clamp(2rem,4vw,3.2rem);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+.soft-section-heading > p {
+    max-width: 370px;
+
+    color: var(--soft-muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   CARDS DE HABILIDADES
+===================================================== */
+
+.soft-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.soft-skill-card {
+    position: relative;
+    min-height: 270px;
+    padding: 30px;
+
+    overflow: hidden;
+
+    border: 1px solid var(--soft-border);
+    border-radius: 20px;
+
+    background: var(--soft-card);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.soft-skill-card::before {
+    content: "";
+    position: absolute;
+
+    top: -100px;
+    right: -100px;
+
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+    background: rgba(104,126,255,0.1);
+    filter: blur(35px);
+
+    transition: opacity 0.35s ease;
+}
+
+.soft-skill-card:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(160,175,255,0.55);
+
+    box-shadow:
+        0 18px 45px rgba(0,0,0,0.22),
+        0 0 30px rgba(104,126,255,0.08);
+}
+
+.skill-number {
+    position: absolute;
+    top: 25px;
+    right: 27px;
+
+    color: rgba(192,205,255,0.5);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.skill-icon {
+    width: 54px;
+    height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 24px;
+
+    border: 1px solid rgba(160,175,255,0.2);
+    border-radius: 16px;
+
+    color: var(--soft-blue);
+    background: rgba(104,126,255,0.1);
+
+    font-size: 1.4rem;
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease;
+}
+
+.soft-skill-card:hover .skill-icon {
+    transform: scale(1.08) rotate(-5deg);
+    background: rgba(104,126,255,0.2);
+}
+
+.soft-skill-card h3 {
+    position: relative;
+    margin-bottom: 12px;
+
+    color: var(--soft-text);
+    font-size: 1.13rem;
+}
+
+.soft-skill-card p {
+    position: relative;
+    margin-bottom: 22px;
+
+    color: var(--soft-muted);
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+
+.skill-category {
+    display: inline-block;
+    padding: 7px 12px;
+
+    border: 1px solid rgba(160,175,255,0.14);
+    border-radius: 30px;
+
+    color: #c4d1f3;
+    background: rgba(104,126,255,0.07);
+
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   EXPERIÊNCIAS NA PRÁTICA
+===================================================== */
+
+.soft-practice-section {
+    padding-top: 100px;
+}
+
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.practice-card {
+    padding: 30px;
+
+    border: 1px solid var(--soft-border);
+    border-radius: 20px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(31,34,57,0.9),
+        rgba(17,22,39,0.9)
+    );
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.practice-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(160,175,255,0.5);
+}
+
+.practice-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    margin-bottom: 28px;
+}
+
+.practice-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: rgba(104,126,255,0.14);
+    color: var(--soft-blue);
+
+    font-size: 1.25rem;
+}
+
+.practice-label {
+    color: #b9c5ee;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: right;
+}
+
+.practice-card h3 {
+    margin-bottom: 5px;
+
+    color: var(--soft-text);
+    font-size: 1.4rem;
+}
+
+.practice-subtitle {
+    margin-bottom: 20px;
+
+    color: var(--soft-purple-light);
+    font-size: 0.85rem;
+}
+
+.practice-description {
+    min-height: 110px;
+    margin-bottom: 25px;
+
+    color: var(--soft-muted);
+    font-size: 0.88rem;
+    line-height: 1.8;
+}
+
+.practice-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.practice-tags span {
+    padding: 7px 10px;
+
+    border: 1px solid rgba(160,175,255,0.13);
+    border-radius: 8px;
+
+    color: #d2dcf5;
+    background: rgba(104,126,255,0.07);
+
+    font-size: 0.69rem;
+}
+
+
+/* =====================================================
+   MENSAGEM FINAL
+===================================================== */
+
+.soft-closing {
+    position: relative;
+
+    max-width: 1150px;
+    margin: 80px auto 110px;
+    padding: 75px 35px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(160,175,255,0.2);
+    border-radius: 28px;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(104,126,255,0.2),
+            transparent 55%
+        ),
+        rgba(23,27,45,0.7);
+
+    text-align: center;
+}
+
+.closing-decoration {
+    margin-bottom: 20px;
+
+    color: var(--soft-blue);
+    font-size: 2rem;
+}
+
+.soft-closing h2 {
+    margin: 20px 0;
+
+    color: var(--soft-text);
+    font-size: clamp(2rem,4vw,3.3rem);
+    line-height: 1.2;
+}
+
+.soft-closing > p {
+    max-width: 650px;
+    margin: 0 auto 28px;
+
+    color: var(--soft-muted);
+    line-height: 1.9;
+}
+
+.soft-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 23px;
+
+    border: 1px solid rgba(160,175,255,0.4);
+    border-radius: 10px;
+
+    color: #ffffff;
+
+    background: linear-gradient(
+        110deg,
+        #7558dc,
+        #436ed5
+    );
+
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.soft-contact-link:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(104,126,255,0.3);
+}
+
+
+/* =====================================================
+   ANIMAÇÕES GERAIS
+===================================================== */
+
+@keyframes softEnter {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.soft-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.soft-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE - TABLETS
+===================================================== */
+
+@media (max-width: 950px) {
+
+    .soft-hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 75px 35px;
+        gap: 30px;
+    }
+
+    .soft-hero-content {
+        margin: auto;
+        text-align: center;
+    }
+
+    .soft-hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-mini-info,
+    .soft-scroll-link {
+        justify-content: center;
+    }
+
+    .soft-visual {
+        max-width: 600px;
+        min-height: 480px;
+    }
+
+    .soft-skills-grid,
+    .practice-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .soft-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE - CELULARES
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .soft-hero {
+        min-height: auto;
+        padding: 65px 20px 40px;
+        gap: 15px;
+    }
+
+    .soft-hero h1 {
+        font-size: 2.65rem;
+        letter-spacing: -1.8px;
+    }
+
+    .soft-hero-description {
+        font-size: 0.94rem;
+    }
+
+    .soft-visual {
+        min-height: 390px;
+        margin-top: 10px;
+        overflow: hidden;
+    }
+
+    .glass-scene {
+        width: 82%;
+    }
+
+    .glass-panel {
+        padding: 20px;
+        border-radius: 17px;
+    }
+
+    .panel-main-content h2 {
+        font-size: clamp(3rem,12vw,4rem);
+        letter-spacing: -2.5px;
+    }
+
+    .panel-brand {
+        width: 35px;
+        height: 35px;
+    }
+
+    .panel-caption span {
+        font-size: 0.48rem;
+    }
+
+    .panel-caption span:last-child {
+        font-size: 0.44rem;
+    }
+
+    .glass-panel-secondary {
+        width: 67%;
+        height: 225px;
+
+        right: -2%;
+        top: 5%;
+
+        padding: 15px;
+    }
+
+    .secondary-content strong {
+        font-size: 1.1rem;
+    }
+
+    .floating-glass-card {
+        right: 0;
+        bottom: 2%;
+
+        min-width: 180px;
+        padding: 10px;
+    }
+
+    .chrome-object-one {
+        width: 160px;
+        height: 260px;
+    }
+
+    .chrome-object-two {
+        width: 260px;
+        height: 130px;
+    }
+
+    .chrome-object-three {
+        width: 120px;
+        height: 190px;
+    }
+
+    .soft-skills-section,
+    .soft-practice-section {
+        padding: 55px 20px;
+    }
+
+    .soft-section-heading h2 {
+        font-size: 2rem;
+    }
+
+    .soft-skills-grid,
+    .practice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .soft-skill-card {
+        min-height: auto;
+    }
+
+    .practice-description {
+        min-height: auto;
+    }
+
+    .soft-closing {
+        margin: 55px 20px 75px;
+        padding: 55px 23px;
+    }
+
+}
+
+
+/* =====================================================
+   ACESSIBILIDADE - MOVIMENTO REDUZIDO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .chrome-object,
+    .glass-shine,
+    .floating-glass-card,
+    .visual-light-point {
+        animation: none !important;
+    }
+
+    .glass-scene,
+    .soft-skill-card,
+    .practice-card {
+        transition: none !important;
+    }
+
+}
